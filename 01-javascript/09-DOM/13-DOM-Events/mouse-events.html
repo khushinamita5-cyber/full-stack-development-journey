@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events</title>
+</head>
+<body>
+
+    <div id="box" style="height:150px; width:200px; background-color:lightblue;">
+        Move your mouse here
+    </div>
+
+    <script>
+        let box = document.querySelector("#box");
+
+        box.onmouseover = function() {
+            box.style.backgroundColor = "lightgreen";
+        };
+
+        box.onmouseout = function() {
+            box.style.backgroundColor = "lightblue";
+        };
+
+        box.onmousedown = function() {
+            console.log("Mouse button pressed");
+        };
+
+        box.onmouseup = function() {
+            console.log("Mouse button released");
+        };
+
+        box.ondblclick = function() {
+            console.log("Double clicked!");
+        };
+    </script>
+
+</body>
+</html>
