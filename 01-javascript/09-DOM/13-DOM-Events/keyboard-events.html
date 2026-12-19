@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Events</title>
+</head>
+<body>
+
+    <h2>Keyboard Events</h2>
+    <input type="text" id="input" placeholder="Type something">
+
+    <script>
+        let input = document.querySelector("#input");
+
+        input.addEventListener("keydown", function(event) {
+            console.log("Key pressed:", event.key);
+            console.log("Key code:", event.code);
+        });
+
+        input.addEventListener("keyup", function(event) {
+            console.log("Key released:", event.key);
+        });
+    </script>
+
+</body>
+</html>
