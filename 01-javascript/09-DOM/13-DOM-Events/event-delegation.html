@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Event Delegation</title>
+</head>
+<body>
+
+    <ul id="list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <button id="addBtn">Add Item</button>
+
+    <script>
+        let list = document.querySelector("#list");
+        let addBtn = document.querySelector("#addBtn");
+
+        // Event delegation
+        list.addEventListener("click", function(event) {
+
+            if(event.target.tagName === "LI") {
+                console.log("Clicked:", event.target.innerText);
+            }
+
+        });
+
+        // Adding new elements
+        addBtn.addEventListener("click", function() {
+
+            let newItem = document.createElement("li");
+
+            newItem.innerText = "New Item";
+
+            list.append(newItem);
+
+        });
+    </script>
+
+</body>
+</html>
